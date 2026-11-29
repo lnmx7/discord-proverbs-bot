@@ -23,3 +23,5 @@
 
 ---
 Made with ❤️ — more projects at https://ahmadds.qzz.io
+
+📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-proverbs-bot/releases)
