@@ -1,12 +1,11 @@
 # Arabic Proverbs Bot
 
-<p align="center"><img src="docs/cover.png" alt="Arabic Proverbs Bot" width="640"></p>
-
 > Shows a random Arabic proverb with /proverb and searches the collection with /proverb-search, ignoring diacritics and common spelling variants.
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-proverbs-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_proverbs_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Arabic` `Proverbs` `Fun`
 
 ## 🚀 طريقة التشغيل
